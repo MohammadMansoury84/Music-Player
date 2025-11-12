@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<StackPane prefHeight="1000.0" prefWidth="1550.0" style="-fx-background-color: #121212;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.playlist.View.PlayListSiting">
+
+
+    <Pane>
+        <children>
+            <Circle fill="#713636" layoutX="-6.0" layoutY="261.0" radius="461.0" style="-fx-fill: radial-gradient(center 50% 50%, radius 70%, #1DB95433, transparent);" />
+            <Circle centerX="13.0" fill="#b7acac" layoutX="-13.0" layoutY="333.0" radius="250" style="-fx-fill: radial-gradient(center 50% 50%, radius 70%, #19141466, transparent);" />
+            <Circle fill="#713636" layoutX="1390.0" layoutY="694.0" radius="461.0" style="-fx-fill: radial-gradient(center 50% 50%, radius 70%, #1DB95433, transparent);" />
+        </children>
+    </Pane>
+
+    <VBox alignment="TOP_LEFT" prefHeight="800.0" prefWidth="1506.0" spacing="25" style="-fx-padding: 35;">
+
+
+        <HBox alignment="CENTER_LEFT" spacing="18.0" style="-fx-padding: 0 0 25 0;">
+            <Button fx:id="back" style="-fx-font-size: 20px; -fx-text-fill: white;                            -fx-background-color: #181818; -fx-background-radius: 50%;                            -fx-padding: 12 15 12 15; -fx-cursor: hand;                            -fx-effect: dropshadow(gaussian, #000000, 10, 0.5, 0, 2);" text="⟵" />
+
+            <VBox spacing="8">
+                <Label style="-fx-font-size: 38px; -fx-font-weight: bold;                               -fx-text-fill: white; -fx-effect: dropshadow(gaussian, #000000, 15, 0.7, 0, 2);" text="Your Library" />
+                <Label style="-fx-font-size: 14px; -fx-text-fill: #b3b3b3;" text="All your playlists in one place" />
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS" />
+
+            <TextField fx:id="name" prefHeight="48.0" prefWidth="198.0" promptText="name..." style="-fx-background-color: #2A2A2A; -fx-background-radius: 25;                               -fx-border-color: #404040; -fx-border-radius: 25;                               -fx-text-fill: white; -fx-prompt-text-fill: #727272;                               -fx-padding: 12 25 12 25; -fx-font-size: 14px;                               -fx-effect: dropshadow(gaussian, #000000, 10, 0.3, 0, 2);" />
+
+            <Button fx:id="create" style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: black;                            -fx-background-color: #1DB954; -fx-background-radius: 25;                            -fx-padding: 12 25 12 25; -fx-cursor: hand;                            -fx-effect: dropshadow(gaussian, #1DB954, 10, 0.5, 0, 3);" text="Create playlist" />
+        </HBox>
+
+
+        <HBox alignment="CENTER_LEFT" spacing="15" style="-fx-padding: 0 0 20 0;">
+            <TextField promptText="Search in playlists..." style="-fx-background-color: #2A2A2A; -fx-background-radius: 25;                               -fx-border-color: #404040; -fx-border-radius: 25;                               -fx-text-fill: white; -fx-prompt-text-fill: #727272;                               -fx-padding: 12 25 12 25; -fx-pref-width: 400;                               -fx-font-size: 14px;                               -fx-effect: dropshadow(gaussian, #000000, 10, 0.3, 0, 2);" />
+            <Button style="-fx-font-size: 16px; -fx-text-fill: white;                            -fx-background-color: #2A2A2A; -fx-background-radius: 50%;                            -fx-padding: 12 15 12 15; -fx-cursor: hand;                            -fx-effect: dropshadow(gaussian, #000000, 8, 0.3, 0, 2);" text="🔍" />
+        </HBox>
+
+
+        <HBox prefHeight="498.0" prefWidth="1165.0" spacing="164.0">
+            <children>
+
+
+                <AnchorPane prefHeight="515.0" prefWidth="183.0">
+                    <ListView fx:id="playlistListView" prefHeight="504.0" prefWidth="220.0" style="-fx-background-color: #0a0a0a;                  -fx-control-inner-background: #0a0a0a;                  -fx-border-color: #1DB95444;                  -fx-border-width: 2;                  -fx-border-radius: 22;                  -fx-background-radius: 22;                  -fx-padding: 15;                  -fx-font-family: 'Segoe UI Semibold';                  -fx-font-size: 16px;                  -fx-text-fill: #EAEAEA;                  -fx-selection-bar: #1DB95466;                  -fx-selection-bar-non-focused: #1DB95466;" /> </AnchorPane>
+
+                <Pane prefHeight="501.0" prefWidth="7.0" />
+
+                <AnchorPane prefHeight="471.0" prefWidth="861.0">
+                    <children>
+                        <Rectangle arcHeight="22.0" arcWidth="22.0" height="502.0" layoutX="-113.0" layoutY="-2.0" style="-fx-fill: linear-gradient(to bottom, #0a0a0a, #000000);                                           -fx-stroke: #1DB95444; -fx-stroke-width: 2;                                           -fx-effect: dropshadow(gaussian, #1DB95455, 18, 0.4, 0, 3);                                           -fx-background-radius: 22; -fx-border-radius: 22;" width="993.0" />
+
+
+                        <Button alignment="CENTER" layoutX="790.0" layoutY="428.0" prefHeight="50.0" prefWidth="59.0" style="-fx-font-size: 14px; -fx-font-weight: bold;                                        -fx-text-fill: black; -fx-background-color: #1DB954;                                        -fx-background-radius: 25; -fx-cursor: hand;                                        -fx-effect: dropshadow(gaussian, #1DB954, 10, 0.5, 0, 3);" AnchorPane.bottomAnchor="22.400000000000034" AnchorPane.rightAnchor="16.399999999999977" />
+
+                        <ImageView fx:id="add" fitHeight="55.0" fitWidth="59.0" layoutX="792.0" layoutY="429.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="16.80000000000001" AnchorPane.rightAnchor="18.600000000000023">
+                            <image>
+                                <Image url="@../photos/pp.png" />
+                            </image>
+                        </ImageView>
+                  <VBox layoutX="739.0" layoutY="14.0" prefHeight="200.0" prefWidth="113.0" spacing="8.0">
+                     <children>
+                        <TextField fx:id="nameMusic" prefHeight="23.0" prefWidth="118.0" promptText="name..." style="-fx-background-color: #2A2A2A; -fx-background-radius: 25;                               -fx-border-color: #404040; -fx-border-radius: 25;                               -fx-text-fill: white; -fx-prompt-text-fill: #727272;                               -fx-padding: 12 25 12 25; -fx-font-size: 14px;                               -fx-effect: dropshadow(gaussian, #000000, 10, 0.3, 0, 2);" visible="false" />
+                        <TextField fx:id="nameArtist" prefHeight="23.0" prefWidth="118.0" promptText="artist..." style="-fx-background-color: #2A2A2A; -fx-background-radius: 25;                               -fx-border-color: #404040; -fx-border-radius: 25;                               -fx-text-fill: white; -fx-prompt-text-fill: #727272;                               -fx-padding: 12 25 12 25; -fx-font-size: 14px;                               -fx-effect: dropshadow(gaussian, #000000, 10, 0.3, 0, 2);" visible="false" />
+                        <TextField fx:id="gener" prefHeight="23.0" prefWidth="118.0" promptText="genre...." style="-fx-background-color: #2A2A2A; -fx-background-radius: 25;                               -fx-border-color: #404040; -fx-border-radius: 25;                               -fx-text-fill: white; -fx-prompt-text-fill: #727272;                               -fx-padding: 12 25 12 25; -fx-font-size: 14px;                               -fx-effect: dropshadow(gaussian, #000000, 10, 0.3, 0, 2);" visible="false" />
+                        <TextField fx:id="topic" prefHeight="23.0" prefWidth="118.0" promptText="topic..." style="-fx-background-color: #2A2A2A; -fx-background-radius: 25;                               -fx-border-color: #404040; -fx-border-radius: 25;                               -fx-text-fill: white; -fx-prompt-text-fill: #727272;                               -fx-padding: 12 25 12 25; -fx-font-size: 14px;                               -fx-effect: dropshadow(gaussian, #000000, 10, 0.3, 0, 2);" visible="false" />
+                              <DatePicker fx:id="date" prefHeight="46.0" prefWidth="126.0" style="         -fx-background-color: linear-gradient(to bottom, #0f0f0f, #1a1a1a);         -fx-background-radius: 30;         -fx-border-color: #1DB954;         -fx-border-width: 2;         -fx-border-radius: 30;         -fx-prompt-text-fill: #9f9f9f;         -fx-text-fill: #EAEAEA;         -fx-font-family: 'Segoe UI Semibold';         -fx-font-size: 15px;         -fx-effect: dropshadow(gaussian, #1DB95455, 10, 0.4, 0, 2);         -fx-padding: 5 10 5 10;     " visible="false" />
+                        <Button fx:id="chose" prefHeight="44.0" prefWidth="142.0" style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: black;                            -fx-background-color: #1DB954; -fx-background-radius: 25;                            -fx-padding: 12 25 12 25; -fx-cursor: hand;                            -fx-effect: dropshadow(gaussian, #1DB954, 10, 0.5, 0, 3);" text="chose" visible="false" />
+                     </children>
+                  </VBox>
+                        <TableView fx:id="musicTable" layoutX="-89.0" layoutY="23.0"
+                                   prefHeight="350.0" prefWidth="738.0"
+                                   style="-fx-background-color: linear-gradient(to bottom, #0d0d0d, #1a1a1a);
+                  -fx-control-inner-background: #0d0d0d;
+                  -fx-border-color: #1DB954;
+                  -fx-border-width: 2;
+                  -fx-border-radius: 18;
+                  -fx-background-radius: 18;
+                  -fx-table-cell-border-color: #1DB95422;
+                  -fx-padding: 10;
+                  -fx-selection-bar: #1DB95488;
+                  -fx-selection-bar-non-focused: #1DB95455;
+                  -fx-text-background-color: #EAEAEA;
+                  -fx-font-family: 'Segoe UI Semibold';
+                  -fx-font-size: 14px;
+                  -fx-effect: dropshadow(gaussian, #1DB95444, 15, 0.3, 0, 2);">
+
+                            <columns>
+                                <TableColumn fx:id="artistCol" prefWidth="100.0" text="Artist" />
+                                <TableColumn fx:id="trackCol" prefWidth="130.0" text="Track" />
+                                <TableColumn fx:id="dateCol" prefWidth="90.0" text="Date" />
+                                <TableColumn fx:id="genreCol" prefWidth="90.0" text="Genre" />
+                                <TableColumn fx:id="lenCol" prefWidth="70.0" text="Length" />
+                                <TableColumn fx:id="topicCol" prefWidth="120.0" text="Topic" />
+                                <TableColumn fx:id="likedCol" prefWidth="70.0" text="❤" />
+                            </columns>
+
+                            <stylesheets>
+                                <URL value="@table-style.css" />
+                            </stylesheets>
+                        </TableView>
+                  <Button fx:id="addMusic" layoutX="724.0" layoutY="340.0" prefHeight="44.0" prefWidth="142.0" style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: black;                            -fx-background-color: #1DB954; -fx-background-radius: 25;                            -fx-padding: 12 25 12 25; -fx-cursor: hand;                            -fx-effect: dropshadow(gaussian, #1DB954, 10, 0.5, 0, 3);" text="add" visible="false" />
+                  <HBox alignment="CENTER" layoutX="-89.0" layoutY="373.0" prefHeight="80.0" prefWidth="738.0" spacing="25" style="-fx-background-color: linear-gradient(to bottom, #0f0f0f, #1a1a1a);                                      -fx-border-color: #1DB95444;                                      -fx-border-width: 1 0 0 0;                                      -fx-padding: 15 20 15 20;                                      -fx-background-radius: 0 0 22 22;">
+                     <children>
+                        <Button fx:id="prevBtn" style="-fx-background-color: transparent; -fx-text-fill: #1DB954;                                            -fx-font-size: 22px; -fx-cursor: hand;" text="⏮" />
+                        <Button fx:id="playPauseBtn" prefHeight="57.0" prefWidth="58.0" style="-fx-background-color: #1DB954; -fx-text-fill: black;                                            -fx-background-radius: 50%;                                            -fx-font-size: 20px; -fx-font-weight: bold;                                            -fx-cursor: hand;                                            -fx-effect: dropshadow(gaussian, #1DB954, 10, 0.5, 0, 3);" text="▶">
+                           <font>
+                              <Font size="24.0" />
+                           </font>
+                        </Button>
+                        <Button fx:id="nextBtn" style="-fx-background-color: transparent; -fx-text-fill: #1DB954;                                            -fx-font-size: 22px; -fx-cursor: hand;" text="⏭" />
+                        <Slider fx:id="progressSlider" prefWidth="380.0" style="-fx-control-inner-background: #333333;                                            -fx-accent: #1DB954;                                            -fx-background-radius: 15;                                            -fx-padding: 4;" />
+                     </children>
+                  </HBox>
+</children>
+                </AnchorPane>
+
+
+
+            </children>
+        </HBox>
+    </VBox>
+</StackPane>

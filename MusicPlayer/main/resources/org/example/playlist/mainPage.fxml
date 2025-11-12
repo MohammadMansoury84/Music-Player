@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+
+<StackPane prefHeight="800" prefWidth="1200" style="-fx-background-color: #000000;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.playlist.View.PlayListView">
+
+
+    <Rectangle fill="#121212" height="800" width="1200" />
+
+
+    <Circle fill="#713636" radius="300" style="-fx-fill: radial-gradient(center 50% 50%, radius 70%, #1DB95433, transparent);" translateX="-200" translateY="-150" />
+    <Circle radius="250" style="-fx-fill: radial-gradient(center 50% 50%, radius 70%, #19141466, transparent);" />
+
+
+    <VBox alignment="CENTER" spacing="60" style="-fx-padding: 50;">
+
+
+        <HBox alignment="CENTER" prefHeight="122.0" prefWidth="1115.0" spacing="15">
+            <Label prefHeight="230.0" prefWidth="364.0" style="-fx-font-size: 42px; -fx-font-weight: bold;                           -fx-text-fill: linear-gradient(to right, #1DB954, #1ED760);                           -fx-effect: dropshadow(gaussian, rgba(29,185,84,0.7), 15, 0.7, 0, 3);" text="          SPOTIFY" textAlignment="CENTER" textFill="#590000" textOverrun="CLIP" />
+        </HBox>
+      
+      
+        <HBox alignment="CENTER" prefWidth="1120.0" spacing="40">
+         <VBox alignment="CENTER" prefHeight="450" prefWidth="350" spacing="25" style="-fx-background-color: rgba(30, 30, 30, 0.8);                          -fx-background-radius: 20;                          -fx-padding: 30;                          -fx-effect: dropshadow(gaussian, rgba(29,185,84,0.3), 25, 0.5, 0, 8);">
+            <children>
+               <ImageView fitHeight="120" fitWidth="120" preserveRatio="true">
+                  <image>
+                     <Image url="@../photos/images.png" />
+                  </image>
+               </ImageView>
+               <Label style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: white;" text="Your playlists" />
+               <Label style="-fx-font-size: 14px; -fx-text-fill: #b3b3b3; -fx-text-alignment: center;" text="Organize your favorite music" wrapText="true" />
+               <Button fx:id="playListBut" style="-fx-font-size: 16px; -fx-font-weight: bold;                                -fx-text-fill: black;                                -fx-background-color: #1DB954;                                -fx-background-radius: 30;                                -fx-padding: 12 30 12 30;                                -fx-cursor: hand;" text="View playlists" />
+            </children>
+         </VBox>
+        </HBox>
+    </VBox>
+</StackPane>

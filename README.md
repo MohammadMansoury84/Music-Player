@@ -1,19 +1,19 @@
 <h1 align="center">
 
-🎵 Music Player
+🎵 Music Player Application
 
 </h1>
 
 <h3 align="center">
 
-A JavaFX Desktop Music Player with Playlist Management
+A JavaFX Desktop Music Player with Custom Playlist Management
 
 </h3>
 
 <p align="center">
 
-A lightweight desktop music application built with Java and JavaFX,
-designed to manage playlists, songs, users, and local audio playback.
+A desktop music application developed using Java and JavaFX, designed
+for managing songs, playlists, users, and local audio playback.
 
 </p>
 
@@ -25,63 +25,144 @@ designed to manage playlists, songs, users, and local audio playback.
 
 🎧 Overview
 
-Music Player is a desktop application developed in Java that provides a
-simple environment for managing and playing music.
+Music Player is a desktop-based music management application developed
+with Java and JavaFX.
 
-The project focuses on applying object-oriented programming concepts and
-software design principles by separating the application into Model,
-View, and Controller layers.
+The main goal of this project is to demonstrate object-oriented
+programming concepts, MVC architecture, GUI development, and custom data
+structure implementation by creating a functional music player system.
 
-The application allows users to create playlists, manage songs, save
-favorite tracks, and interact with a graphical music interface.
+The application allows users to manage songs, create playlists, organize
+favorite tracks, and play local audio files through an interactive
+graphical interface.
 
-✨ Highlights
+✨ Features
 
-🎼 Playlist Management - Create and manage multiple playlists - Add
-and remove songs - Maintain playlist data using custom data structures
+🎶 Music Management
 
-🎵 Music Library - Store song information including: - Artist name -
-Track name - Genre - Release date - Audio path
+Add and manage songs
 
-▶️ Audio Playback - Play local music files - Pause and control
-playback - JavaFX Media Player integration
+Store song information:
 
-❤️ User Features - User profile management - Favorite songs
-collection - Personal playlists
+Artist name
 
-🧠 Technical Concepts
+Track name
 
-This project demonstrates:
+Genre
 
-Object-Oriented Programming (OOP)
+Release date
 
-MVC architecture
+Music details
 
-JavaFX GUI development
+Manage favorite songs
 
-Event-driven programming
+📂 Playlist System
 
-Data structure implementation
+The application provides a complete playlist management system:
 
-Media handling in Java
+Create playlists
 
-🛠️ Built With
+Add songs to playlists
+
+Remove songs
+
+Merge playlists
+
+Manage personal music collections
+
+▶️ Audio Playback
+
+Using JavaFX Media API:
+
+Play local audio files
+
+Pause and resume playback
+
+Control current track
+
+Manage music playback through GUI
+
+👤 User Management
+
+Each user can have:
+
+Personal playlists
+
+Favorite songs
+
+Music collections
+
+🛠️ Languages and Tools
 
 <p align="left">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="55"/>{=html}
+<a href="https://www.java.com" target="_blank">{=html}
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>{=html}
+</a>{=html}
+
+<a href="https://openjfx.io/" target="_blank">{=html}
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="javafx" width="40" height="40"/>{=html}
+</a>{=html}
+
+<a href="https://maven.apache.org/" target="_blank">{=html}
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="maven" width="40" height="40"/>{=html}
+</a>{=html}
+
+<a href="https://git-scm.com/" target="_blank">{=html}
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>{=html}
+</a>{=html}
+
+<a href="https://www.jetbrains.com/idea/" target="_blank">{=html}
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="intellij" width="40" height="40"/>{=html}
+</a>{=html}
 
 </p>
 
-Java
+🏗️ Architecture
 
-JavaFX
+The project follows the MVC (Model-View-Controller) design pattern.
 
-JavaFX Media API
+📦 Model Layer
 
-FXML
+Responsible for managing application data.
 
-Object-Oriented Design
+Main classes:
+
+Song - Stores music information - Handles song properties
+
+Playlist - Manages collections of songs - Provides add/remove
+operations - Uses custom data structure implementation
+
+User - Stores user information - Manages personal playlists and
+favorites
+
+🎨 View Layer
+
+The user interface is developed using JavaFX and FXML.
+
+Responsibilities:
+
+Display application screens
+
+Handle user interactions
+
+Provide music player controls
+
+⚙️ Controller Layer
+
+The controller connects the interface with application logic.
+
+Main controller:
+
+PlayListController
+
+Responsibilities:
+
+Handle playlist operations
+
+Manage user actions
+
+Update application state
 
 📂 Project Structure
 
@@ -100,20 +181,36 @@ MusicPlayer
 │   └── PlayListSiting.java
 │
 └── Resources
-    └── FXML Files
+    ├── FXML Files
+    └── Media Resources
 
-🏗️ Architecture
+🧠 Technical Highlights
 
-The application follows a simple MVC-based structure:
+Custom Data Structure
 
-Model - Handles application data - Represents users, songs, and
-playlists
+The project demonstrates data structure concepts by implementing
+playlist management logic using custom structures instead of relying
+only on built-in collections.
 
-View - Provides JavaFX user interface - Handles user interaction
+Concepts covered:
 
-Controller - Connects UI actions with application logic
+Nodes
 
-🚀 Running The Project
+Linked Lists
+
+Dynamic data management
+
+JavaFX Media Integration
+
+The application uses JavaFX Media API for audio playback and controlling
+local music files.
+
+FXML Based Interface
+
+FXML separates UI design from application logic, improving code
+organization and maintainability.
+
+🚀 How To Run
 
 Requirements
 
@@ -123,37 +220,42 @@ JavaFX SDK
 
 IntelliJ IDEA
 
-Steps
+Installation
 
 git clone https://github.com/MohammadMansoury84/Music-Player.git
 
-Open the project in IntelliJ IDEA and run:
+Open the project in IntelliJ IDEA.
+
+Run:
 
 HelloApplication.java
 
 📸 Screenshots
 
-Add screenshots here:
+Place screenshots in:
 
 screenshots/
 
-├── main-page.png
+├── banner.png
+├── homepage.png
 ├── playlist.png
 └── player.png
 
 🔮 Future Improvements
 
-Database support
-
-Online music streaming
-
-Search system
+Database integration
 
 User authentication
 
-Music recommendation system
+Online music streaming
+
+Search and filtering system
+
+Recommendation system
 
 Cloud playlist synchronization
+
+Audio visualization
 
 👨‍💻 Developer
 

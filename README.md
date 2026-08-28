@@ -6,9 +6,6 @@
 A desktop music application developed using Java and JavaFX, designed for managing songs, playlists, users, and local audio playback.
 </p>
 
-<p align="center">
-<img src="screenshots/banner.png" width="850">
-</p>
 
 ## 🎧 Overview
 
